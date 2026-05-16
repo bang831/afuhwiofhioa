@@ -5,7 +5,199 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LANNGOOD</title>
     <link rel="stylesheet" href="css/index.css">
-    <link rel="icon" type="image/jpeg" href="image/icon.jpg">
+    <style>
+        * {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(/image/latar.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.bagiannav {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 100px;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.5);
+    user-select: none;
+    -webkit-user-select: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.bagiannav nav {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 30px;
+}
+
+.nav {
+    text-decoration: none;
+    color: rgb(153, 6, 6);
+    font-size: 16;
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+
+.nav:hover {
+    transform: scale(1.1);
+    color: blue;
+    margin-top: 1px;
+    font-weight: bold;
+}
+
+.text {
+    transition: all 0.5s ease;
+    cursor: pointer;
+    color: white;
+}
+
+.text:hover {
+    margin-left: 10px;
+}
+
+section {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 100vh;
+    min-width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.bagianhome {
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+.foto,
+.inifoto {
+    margin-bottom: 30px;
+    border-radius: 20px;
+    width: 400px;
+    height: 400px;
+    overflow: hidden;
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+
+.foto:hover {
+    transform: scale(1.1);
+}
+
+.inifoto:hover {
+    margin-bottom: 50px;
+    border-radius: 25px;
+    box-shadow: 0 0 5px gray,
+        0 0 10px red;
+}
+
+.hai {
+    width: 150px;
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+
+.hai:hover {
+    margin-left: 5px;
+}
+
+.button {
+    text-align: center;
+    padding: 10px;
+    border-radius: 3px;
+    background-color: white;
+    width: 130px;
+    margin-top: 20px;
+    transition: all 0.5s ease;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.inihobi {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.button:hover {
+    transform: scale(1.1);
+}
+
+.hobi1 {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.isi {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.3);
+    height: 320px;
+    width: 300px;
+    border-radius: 30px;
+    color: white;
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(1px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+
+.isi:hover {
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    transform: scale(1.1);
+}
+
+.judulhobi {
+    margin: 10px auto;
+    font-size: 20px;
+}
+
+.dekshobi {
+    margin-top: 50px;
+}
+
+.fotohobi1 {
+    height: 70px;
+    width: 70px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dekshobi {
+    font-size: 15px;
+}
+
+    </style>
 </head>
 <body>
     <div class="bagiannav">
